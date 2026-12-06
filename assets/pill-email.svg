@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="102" height="46" viewBox="0 0 102 46" role="img" aria-label="Email">
-<title>Email</title>
-<style>@font-face{font-family:'SG5';src:url(data:font/woff2;base64,d09GMgABAAAAAAOMABAAAAAABoQAAAMxAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgSgcKgZgP1NUQVQqAFQRCAqEdIQRATYCJAMkCxQABCAFUAcgDAcb+QRRVC9eQX4c5GT05srD1ILWylUJW6Y1EaU58zWCp73/c87ufZ/SW3UgPDiQOBCyKdJVFLHZ+ffvd1/53R/1QSZgkkZQI4TRGls7jU2VmZuiI6dqS+UCNn7FqjU8l/7F2nlW4QotA+p8NJCBnAsy0unAxzzdJnb4FDlQs0lHv8QCjQEhqQmBEAIN9TZSmj138WpND+84fVRTFZQiEIf2nDyqPgKhktQX6ktmqrDYZjU12JyEpO5tYIKzSvK29FJ6X/2h9irsr1LH+KVGepjWY1G0TWw1MnoRanj1uYvwSXdH8tf/P6muRm8ExF/pAN1lIdQXaC3QWTq3b//pgCQgcvwCCRmtZZxjKtPRWH1Jpbs5djjgSCnkwOH3ys9yWC4VAu46RCmaITQALdEIX/AvGqMxqBBSKUIIcWtpiemN6QervphqR+szUrvxAps8egJV9SO606ztxZBntPHDx1M9xbXuRc1+o7Zd13fWIjXL/dpN70fNNfrwEkCRGy8v8NHTKVC98rF36/5hoGETGGBlTOvz86WsUdy455S3rrFTehBQDSG09SiQhq8XvsS2vSDRcvf1K1hrVDXKjcCxm5sBB74jVE8gobnFPFTS9qTmuFHboesHnHHqWBWfnZnhmuHieM+EeCVBFE7TyNx1etNE1UjzosupaQcni/WPzKcPYru3/j39a7EEMp1WSbcNceRy3ENIfF4Q8ZKp3/fup/Vpo6d5BxBwsLsz5EyQKbiKzARfZmMiSXwfoYjvGU2QDuIHiaSS4qY07LZ4ehxNm56fkXiBdWXGhpDWcbnZ1d9PUrQ2yFeLPme0JBJlIPgg7wAs/s5RWr69SGSebL3myHSOmh9AZQUr/PPmAHD4E8q+ugrKedhGXLdGbLcK3GCor5r3DVLXV33UqddQfZiAz+ngQzUIJNZ273yTZjH5v/o5/wM/3hLB35MS3A0uTblTHoQ6CQTfXc8X6oDXggClQe3TbVVIwyxIMwwOJgSL8waLMSxYLNDAcpXmUhf+hJwNlEXVIGpKhgoaawrmr9TRSnvsc8ZhO5y0zh4H7LPfaUvssdsBZxyRgfLWSKh/jHLnvcETAAA=) format('woff2');}.SG5{font-family:'SG5','Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif;}</style>
-<rect x="1" y="1" width="100" height="44" rx="8" fill="#232323" stroke="#3A3A3A"/>
-<text x="22.0" y="28.5" class="SG5" font-size="15" fill="#F2F2F2">Email</text>
-<path d="M71.6 28.5 L82.6 17.5 M74.9 17.5 H82.6 V25.2" fill="none" stroke="#F2F2F2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="48" viewBox="0 0 118 48" role="img">
+<style>text{font-family:Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;}</style>
+
+<rect x="1" y="1" width="116" height="46" rx="23" fill="#061C2C" stroke="#334B60" stroke-width="1.5"/>
+<text x="26" y="30" font-size="17" font-weight="500" fill="#E8EEF3">Email</text>
+<path d="M80 29 L91 18 M82 18 H91 V27" fill="none" stroke="#E8EEF3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
 </svg>
