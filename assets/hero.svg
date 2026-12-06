@@ -12,6 +12,7 @@
 <text x="48" y="78" font-size="14" letter-spacing="3" fill="#91A1B2">AI/ML  •  DATA SCIENCE  •  GENERATIVE AI  •  AGENTIC AI</text>
 <text x="46" y="150" font-size="62" font-weight="700" fill="#E8EEF3" letter-spacing="-1.5">Harsh Bhushan</text>
 <rect x="48" y="172" width="64" height="3" rx="1.5" fill="#91A1B2"/>
+<g><rect x="540" y="111" width="196" height="46" rx="23" fill="#193347" stroke="#4F6478" stroke-width="1.5"/><text x="566" y="140" font-size="17" font-weight="600" fill="#E8EEF3">Visit portfolio</text><path d="M698 143 L710 131 M701 131 H710 V140" fill="none" stroke="#E8EEF3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="48" y="212" font-size="17" fill="#B7C7D6">B.Tech Information Technology at Manipal Institute of Technology, Bengaluru</text>
 
 </svg>
